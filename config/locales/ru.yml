@@ -88,6 +88,8 @@ ru:
       reauthorization:
         generic: 'Не удалось повторно авторизовать WhatsApp. Пожалуйста, попробуйте еще раз.'
         not_supported: 'Повторная авторизация не поддерживается для данного типа канала WhatsApp.'
+    reports:
+      date_range_too_long: Диапазон дат не может превышать 6 месяцев
     inboxes:
       imap:
         socket_error: Пожалуйста, проверьте сетевое подключение, адрес IMAP и повторите попытку.
@@ -129,6 +131,14 @@ ru:
   reports:
     period: Отчётный период с %{since} по %{until}
     utc_warning: Отчёт создан в часовом поясе UTC
+    conversation_csv:
+      avg_customer_waiting_time: Среднее время ожидания клиента
+      avg_first_response_time: Среднее время первого ответа
+      avg_resolution_time: Среднее время завершения
+      conversations_count: Диалоги
+      incoming_messages_count: Полученные сообщения
+      outgoing_messages_count: Отправленные сообщения
+      resolution_count: Количество завершений
     agent_csv:
       agent_name: Имя оператора
       conversations_count: Назначенные диалоги
@@ -177,6 +187,7 @@ ru:
         agent_name: Имя оператора
         rating: Оценка
         feedback: Комментарий к отзыву
+        review_notes: Заметки к отзыву
         recorded_at: Дата записи
   notifications:
     notification_title:
@@ -317,6 +328,9 @@ ru:
       short_description: 'Синхронизация контактов и диалогов с LeadSquared CRM.'
       description: 'Синхронизация контактов и диалогов с LeadSquared CRM. Эта интеграция автоматически создает лиды в LeadSquared при добавлении новых контактов, и ведет разговор активности, чтобы обеспечить вашу команду продаж полным контекстом.'
   captain:
+    api_key_missing: API-ключ Captain AI не настроен.
+    disabled: Captain AI отключен для этой учетной записи.
+    upgrade: Обновите свой тариф, чтобы включить Captain AI
     copilot_message_required: Необходимо ввести сообщение
     copilot_error: 'Пожалуйста, подключите ассистента к этому источнику входящих для использования Copilot'
     copilot_limit: 'У вас закончились кредиты для Copilot. Вы можете купить дополнительные кредиты в разделе биллинга.'
